@@ -1,0 +1,5 @@
+youtube-transcript-api
+yt-dlp
+groq
+fpdf2
+python-dotenv
